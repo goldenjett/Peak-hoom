@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Peak Athlete</title><link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#eef1f4;--card:#fff;--ink:#14213d;--sub:#5c667a;--go:#1f5eff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#19233a;--ink:#eef2fb;--sub:#a3aec4;--go:#6b93ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px Barlow,system-ui,sans-serif;padding:12px 14px 90px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}h1,h2,.n{font-family:'Barlow Condensed',sans-serif;margin:8px 0}
+.n{font-size:44px;line-height:1}.big{font-size:128px;text-align:center}.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c{background:var(--card);border-radius:14px;padding:12px 14px;margin:10px 0}.g .c{margin:0}small{color:var(--sub);display:block}
+button,select,input{font:600 16px Barlow,system-ui;padding:12px 16px;border-radius:10px;border:1px solid var(--sub);background:var(--card);color:var(--ink)}
+button.p{background:var(--go);border-color:var(--go);color:#fff}.w{width:100%}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;padding:12px 2px}nav button.on{color:var(--go)}
+table{width:100%;border-collapse:collapse}td{padding:6px 2px;border-bottom:1px solid var(--bg)}svg{width:100%;display:block}
+#msg{color:var(--sub);min-height:20px}
+</style></head><body>
+<header><h1>Peak Athlete</h1><button id="conn" class="p">Connect band</button></header>
+<div id="msg">Close the Hume app, then connect.</div><main id="view"></main><nav id="nav"></nav>
+<script type="module" src="js/ui.js"></script></body></html>
